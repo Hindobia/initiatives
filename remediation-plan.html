@@ -813,33 +813,33 @@
        ================================================================= -->
   <script>
     // مفتاح التخزين المحلي في المتصفح
-    const STORAGE_KEY = 'hindobia_remediation_plan_1448_v1';
+    const STORAGE_KEY = 'hindobia_remediation_plan_1448_v2';
 
     // قائمة طلاب الصف الثاني الابتدائي (أ) - 22 طالبًا (تشمل جميع الأسماء المذكورة في الملفين)
-    const BASE_STUDENTS = [
-      { id: 1, name: 'علي فلاح الشهراني', lughatiScore: 17, islamicScore: 20 },
-      { id: 2, name: 'سعيد أحمد القحطاني', lughatiScore: 18, islamicScore: 20 },
-      { id: 3, name: 'شبيب عبدالله البيشي', lughatiScore: 18, islamicScore: 20 },
-      { id: 4, name: 'سلطان عبدالرحمن المعاوي', lughatiScore: 19, islamicScore: 15 },
-      { id: 5, name: 'فيصل إبراهيم القحطاني', lughatiScore: 19, islamicScore: 18 },
-      { id: 6, name: 'ياسر رائد الجابري', lughatiScore: 19, islamicScore: 18 },
-      { id: 7, name: 'محمد سعد الأكلبي', lughatiScore: 19, islamicScore: 20 },
-      { id: 8, name: 'عبدالعزيز خالد الشمراني', lughatiScore: 19, islamicScore: 20 },
-      { id: 9, name: 'تركي فهد الحارثي', lughatiScore: 19, islamicScore: 20 },
-      { id: 10, name: 'نواف بندر الغامدي', lughatiScore: 19, islamicScore: 20 },
-      { id: 11, name: 'راكان ماجد العتيبي', lughatiScore: 19, islamicScore: 20 },
-      { id: 12, name: 'سعد ناصر السبيعي', lughatiScore: 19, islamicScore: 20 },
-      { id: 13, name: 'مشعل طلال الزهراني', lughatiScore: 19, islamicScore: 20 },
-      { id: 14, name: 'بدر عادل العمري', lughatiScore: 19, islamicScore: 20 },
-      { id: 15, name: 'زياد وليد الشهري', lughatiScore: 19, islamicScore: 20 },
-      { id: 16, name: 'فارس حمد الدوسري', lughatiScore: 19, islamicScore: 20 },
-      { id: 17, name: 'عبدالله صالح المالكي', lughatiScore: 20, islamicScore: 20 },
-      { id: 18, name: 'عمر يوسف القرني', lughatiScore: 20, islamicScore: 20 },
-      { id: 19, name: 'أحمد منصور العسيري', lughatiScore: 20, islamicScore: 20 },
-      { id: 20, name: 'ريان سامي الحربي', lughatiScore: 20, islamicScore: 20 },
-      { id: 21, name: 'تميم حمود البقمي', lughatiScore: 20, islamicScore: 20 },
-      { id: 22, name: 'يزن خلف الجهني', lughatiScore: 20, islamicScore: 20 }
-    ];
+const BASE_STUDENTS = [
+  { id: 1, name: 'حاتم فايز شبنان الشهراني', lughatiScore: 17, islamicScore: 20 },
+  { id: 2, name: 'رائد سالم الحارثي', lughatiScore: 18, islamicScore: 20 },
+  { id: 3, name: 'سعد سحمي السبيعي', lughatiScore: 18, islamicScore: 20 },
+  { id: 4, name: 'سعيد احمد عوض القحطاني', lughatiScore: 19, islamicScore: 15 },
+  { id: 5, name: 'سلطان عبدالرحمن المعاوي', lughatiScore: 19, islamicScore: 18 },
+  { id: 6, name: 'سلطان عبود فالح الاكلبي', lughatiScore: 19, islamicScore: 18 },
+  { id: 7, name: 'سلمان عبدالله عايض الحارثي', lughatiScore: 19, islamicScore: 20 },
+  { id: 8, name: 'شبيب عبدالله سعيد البيشي', lughatiScore: 19, islamicScore: 20 },
+  { id: 9, name: 'طلال سلطان مناحي القحطاني', lughatiScore: 19, islamicScore: 20 },
+  { id: 10, name: 'عبدالعزيز حسن', lughatiScore: 19, islamicScore: 20 },
+  { id: 11, name: 'عبدالعزيز عبدالرحمن سيف الشهراني', lughatiScore: 19, islamicScore: 20 },
+  { id: 12, name: 'عبدالكريم سعيد عجب الشهراني', lughatiScore: 19, islamicScore: 20 },
+  { id: 13, name: 'عبدالله سعد محمد العلياني', lughatiScore: 19, islamicScore: 20 },
+  { id: 14, name: 'عبود حسين عبود المعاوي', lughatiScore: 19, islamicScore: 20 },
+  { id: 15, name: 'علي فلاح الشهراني', lughatiScore: 19, islamicScore: 20 },
+  { id: 16, name: 'فيصل ابراهيم سيف القحطاني', lughatiScore: 19, islamicScore: 20 },
+  { id: 17, name: 'مبارك خالد مبارك الشهراني', lughatiScore: 20, islamicScore: 20 },
+  { id: 18, name: 'محمد اسماعيل محمد الحارثي', lughatiScore: 20, islamicScore: 20 },
+  { id: 19, name: 'محمد عايض سيف القحطاني', lughatiScore: 20, islamicScore: 20 },
+  { id: 20, name: 'محمد عبدالله مسفر الشهراني', lughatiScore: 20, islamicScore: 20 },
+  { id: 21, name: 'ناصر عبود فالح الاكلبي', lughatiScore: 20, islamicScore: 20 },
+  { id: 22, name: 'ياسر رائد عابد الجابري', lughatiScore: 20, islamicScore: 20 }
+];
 
     // تعريف المادتين والمهارات والأنشطة المتدرجة وبطاقات الخروج والنشاط المنزلي
     const SUBJECTS_CONFIG = {
