@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حملة يا مال العز | مشاركة الطالبة أسمهان يوسف القرني</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo, Tajawal, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#0b2f30',
+            emeraldMain: '#0f3d3e',
+            emeraldMid: '#165b5c',
+            emeraldLight: '#1e7373',
+            royalGold: '#d4af37',
+            goldSoft: '#f3e5ab',
+            goldBright: '#ffd700',
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            tajawal: ['Tajawal', 'sans-serif'],
+            amiri: ['Amiri', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: radial-gradient(circle at top right, #1e7373 0%, #0f3d3e 48%, #082324 100%);
+      color: #ffffff;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* خلفية هندسية وطنية ناعمة */
+    .islamic-pattern {
+      background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1.5px, transparent 1.5px),
+        radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    /* زجاجية فاخرة */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(22, 91, 92, 0.72), rgba(11, 47, 48, 0.88));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .gold-border-glow {
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.18);
+    }
+
+    .gold-text-gradient {
+      background: linear-gradient(135deg, #fff5cc 0%, #f3e5ab 35%, #d4af37 70%, #b8860b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #e5c158 0%, #d4af37 55%, #b58d22 100%);
+      color: #0b2f30;
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.5);
+    }
+
+    .btn-gold:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    /* حركات ناعمة */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+
+    @keyframes shineSweep {
+      0% { transform: translateX(120%) rotate(25deg); }
+      100% { transform: translateX(-180%) rotate(25deg); }
+    }
+    .shine-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .shine-effect::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 45%;
+      height: 200%;
+      background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.32), transparent);
+      animation: shineSweep 4.5s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.08); opacity: 0; }
+      100% { transform: scale(1.08); opacity: 0; }
+    }
+    .medal-ring::before {
+      content: '';
+      position: absolute;
+      inset: -8px;
+      border-radius: 9999px;
+      border: 2px solid #d4af37;
+      animation: pulseRing 2.5s infinite;
+    }
+
+    /* خيارات الأسئلة */
+    .option-card {
+      background: rgba(15, 61, 62, 0.78);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      transition: all 0.25s ease;
+    }
+    .option-card:hover:not(:disabled) {
+      background: rgba(30, 115, 115, 0.85);
+      border-color: #d4af37;
+      transform: translateX(-4px);
+    }
+    .option-correct {
+      background: linear-gradient(135deg, rgba(16, 124, 92, 0.92), rgba(15, 84, 68, 0.95)) !important;
+      border-color: #ffd700 !important;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
+    }
+    .option-gentle {
+      background: rgba(212, 175, 55, 0.22) !important;
+      border-color: #f3e5ab !important;
+    }
+
+    /* كانفاس الكونفيتي والجسيمات */
+    #particlesCanvas, #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+    #particlesCanvas { z-index: 1; }
+    #confettiCanvas { z-index: 50; }
+  </style>
+</head>
+<body class="islamic-pattern selection:bg-royalGold selection:text-emeraldDeep">
+
+  <!-- كانفاس الجسيمات الخفيفة والكونفيتي -->
+  <canvas id="particlesCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- زر التحكم بالصوت عائم في الزاوية -->
+  <button id="soundToggleBtn" type="button" onclick="toggleSound()" aria-label="تبديل المؤثرات الصوتية"
+    class="fixed top-4 left-4 z-40 glass-card px-3.5 py-2 rounded-full flex items-center gap-2 text-xs sm:text-sm font-bold text-goldSoft hover:border-royalGold transition cursor-pointer">
+    <span id="soundIcon">🔊</span>
+    <span id="soundLabel" class="hidden sm:inline">الصوت مفعّل</span>
+  </button>
+
+  <!-- الحاوية الرئيسية -->
+  <main class="relative z-10 max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8 flex-1">
+
+    <!-- 1. الترويسة الرسمية والهوية الوطنية -->
+    <header class="glass-card rounded-3xl p-5 sm:p-8 relative overflow-hidden">
+      <!-- الصف العلوي: يمين (التسلسل الإداري) ويسار (مربع شعار وزارة التعليم) -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-6 border-b border-royalGold/30">
+        <!-- الجهة اليمنى -->
+        <div class="text-center sm:text-right space-y-1">
+          <p class="text-sm sm:text-base font-extrabold text-goldSoft">المملكة العربية السعودية</p>
+          <p class="text-sm sm:text-base font-bold text-white">وزارة التعليم</p>
+          <p class="text-xs sm:text-sm font-semibold text-white/90">الإدارة العامة للتعليم بمنطقة عسير</p>
+          <p class="text-xs sm:text-sm font-extrabold text-royalGold">ابتدائية أنجال بيشة الأهلية - بنات | بيشة</p>
+        </div>
+
+        <!-- الجهة اليسرى: مربع متناسب لشعار وزارة التعليم يستدعي moe.png من مستودع GitHub -->
+        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-emeraldDeep/75 border border-royalGold/45 p-2 flex items-center justify-center shrink-0 shadow-inner">
+          <img id="moeHeaderImg" src="moe.png" alt="شعار وزارة التعليم"
+            class="w-full h-full object-contain drop-shadow"
+            onerror="this.style.display='none'; document.getElementById('moeHeaderSvgFallback').classList.remove('hidden');" />
+          
+          <div id="moeHeaderSvgFallback" class="hidden flex flex-col items-center justify-center text-white text-center">
+            <svg class="w-14 sm:w-16 h-7" viewBox="0 0 220 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="48" r="4" fill="white"/><circle cx="110" cy="59" r="4" fill="white"/><circle cx="110" cy="70" r="4" fill="white"/>
+              <circle cx="96" cy="44" r="4" fill="white"/><circle cx="96" cy="55" r="4" fill="white"/><circle cx="96" cy="66" r="4" fill="white"/>
+              <circle cx="124" cy="44" r="4" fill="white"/><circle cx="124" cy="55" r="4" fill="white"/><circle cx="124" cy="66" r="4" fill="white"/>
+              <circle cx="82" cy="39" r="4.2" fill="white"/><circle cx="82" cy="50" r="4.2" fill="white"/><circle cx="82" cy="61" r="4.2" fill="white"/>
+              <circle cx="138" cy="39" r="4.2" fill="white"/><circle cx="138" cy="50" r="4.2" fill="white"/><circle cx="138" cy="61" r="4.2" fill="white"/>
+              <circle cx="67" cy="33" r="4.6" fill="white"/><circle cx="67" cy="45" r="4.6" fill="white"/><circle cx="67" cy="57" r="4.6" fill="white"/>
+              <circle cx="153" cy="33" r="4.6" fill="white"/><circle cx="153" cy="45" r="4.6" fill="white"/><circle cx="153" cy="57" r="4.6" fill="white"/>
+              <circle cx="51" cy="26" r="5" fill="white"/><circle cx="51" cy="39" r="5" fill="white"/><circle cx="51" cy="52" r="5" fill="white"/>
+              <circle cx="169" cy="26" r="5" fill="white"/><circle cx="169" cy="39" r="5" fill="white"/><circle cx="169" cy="52" r="5" fill="white"/>
+              <circle cx="34" cy="18" r="5.5" fill="white"/><circle cx="34" cy="32" r="5.5" fill="white"/><circle cx="34" cy="46" r="5.5" fill="white"/>
+              <circle cx="186" cy="18" r="5.5" fill="white"/><circle cx="186" cy="32" r="5.5" fill="white"/><circle cx="186" cy="46" r="5.5" fill="white"/>
+            </svg>
+            <span class="text-[10px] font-extrabold leading-tight mt-1">وزارة التعليم</span>
+            <span class="text-[7px] text-white/80 font-tajawal">Ministry of Education</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- وسط الشاشة تحت النص والشعار: برنامج اعتزاز | يا مال العز -->
+      <div class="text-center pt-6">
+        <div class="animate-float inline-flex flex-col items-center justify-center mb-4">
+          <div class="shine-effect inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3 rounded-2xl bg-emeraldDeep/80 border-2 border-royalGold/65 shadow-xl">
+            <svg class="w-8 h-8 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 64 64" fill="none">
+              <path d="M22 14C22 9 42 9 42 14C42 22 25 36 18 52L25 55C31 41 44 26 44 14C44 6 20 6 20 14C20 26 33 41 39 55L46 52C39 36 22 22 22 14Z" fill="url(#ribbonGrad)"/>
+              <defs>
+                <linearGradient id="ribbonGrad" x1="18" y1="8" x2="46" y2="55" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFF7D6"/>
+                  <stop offset="0.5" stop-color="#D4AF37"/>
+                  <stop offset="1" stop-color="#9E7B1C"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <h1 class="text-xl sm:text-3xl font-black tracking-wide">
+              <span class="text-white">برنامج اعتزاز</span>
+              <span class="text-royalGold mx-2">|</span>
+              <span class="gold-text-gradient">يا مال العز</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- عبارة الحملة الرئيسة -->
+        <h2 class="text-xl sm:text-3xl font-extrabold text-white mt-2 leading-relaxed">
+          «يَامَال العِز نردّدها.. وجنودنا تجسّدها»
+        </h2>
+        <p class="text-sm sm:text-lg text-goldSoft/95 font-medium mt-2">
+          شكرًا لمن يقف على الجبهات حاميًا لهذه البلاد.. 🇸🇦
+        </p>
+
+        <!-- شارة مشاركة الطالبة وإهداء المعلمة في الترويسة -->
+        <div class="mt-6 pt-5 border-t border-white/15 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div class="shine-effect inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-gradient-to-l from-emeraldDeep via-emeraldMain to-emeraldDeep border border-royalGold/60 shadow-lg">
+            <div class="w-10 h-10 rounded-xl bg-royalGold/20 border border-royalGold flex items-center justify-center text-royalGold font-black text-lg shrink-0">
+              🌸
+            </div>
+            <div class="text-right space-y-0.5">
+              <div class="text-[11px] sm:text-xs text-goldSoft font-bold">مشاركة الطالبة: <span class="text-white font-black">أسمهان يوسف القرني</span> — الصف الأول الابتدائي (ب)</div>
+              <div class="text-xs sm:text-sm font-extrabold text-white">
+                بإشراف المعلمة الفاضلة: <span class="text-royalGold">أ. هدى جابر الطيب</span> <span class="text-royalGold mx-1">|</span> <span class="text-xs font-semibold text-goldSoft">ابتدائية أنجال بيشة الأهلية - بنات</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. بطاقة المقدمة التربوية والدعاء للوطن والقيادة -->
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-royalGold/20 border border-royalGold/60 flex items-center justify-center text-2xl shrink-0">
+          🌿
+        </div>
+        <div>
+          <h3 class="text-lg sm:text-2xl font-extrabold text-goldSoft">إهداء وفخر من الطالبة أسمهان يوسف القرني</h3>
+          <p class="text-xs sm:text-sm text-white/80">إلى زميلاتي في المدرسة وإلى كل محبٍّ لهذا الوطن الغالي</p>
+        </div>
+      </div>
+
+      <p class="text-base sm:text-lg leading-loose text-white/95 font-tajawal bg-emeraldDeep/45 p-4 sm:p-5 rounded-2xl border border-white/10">
+        زميلاتي الجميلات في <span class="text-goldSoft font-bold">ابتدائية أنجال بيشة الأهلية - بنات</span>، ومعلمتي الغالية <span class="text-royalGold font-bold">أ. هدى جابر الطيب</span>، وجميع أهلي وأصدقائي وكل من يزور صفحتي..
+        أهديكم هذه المشاركة الوطنية احتفاءً بحملة <span class="text-royalGold font-bold">«يا مال العز»</span>؛ لنعبّر معًا عن فخرنا واعتزازنا بـ
+        <span class="text-goldSoft font-bold">جنودنا البواسل</span> الذين يحمون حدود وطننا الغالي بكل شجاعة وإخلاص. شاركوا في التحدي واحصلوا على وسامكم الخاص!
+      </p>
+
+      <!-- إطار الدعاء للوطن والقيادة والجنود -->
+      <div class="gold-border-glow rounded-3xl p-5 sm:p-7 bg-gradient-to-b from-emeraldDeep/90 to-emeraldMain/85 text-center relative">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-royalGold/20 border border-royalGold/50 text-goldSoft text-xs sm:text-sm font-bold mb-4">
+          <span>🤲</span>
+          <span>دُعَاءٌ لِلْوَطَنِ وَالْقِيَادَةِ وَجُنُودِنَا الْبَوَاسِل</span>
+        </div>
+
+        <p class="font-amiri text-xl sm:text-3xl leading-relaxed sm:leading-loose text-goldSoft font-bold px-2">
+          «اللَّهُمَّ احْفَظْ بِلَادَنَا الْمَمْلَكَةَ الْعَرَبِيَّةَ السُّعُودِيَّةَ، وَأَدِمْ عَلَيْهَا نِعْمَةَ الْأَمْنِ وَالْأَمَانِ وَالِاسْتِقْرَارِ، وَوَفِّقْ خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ الْمَلِكَ سَلْمَانَ بْنَ عَبْدِالْعَزِيزِ آلَ سُعُودٍ، وَسُمُوَّ وَلِيِّ عَهْدِهِ الْأَمِينَ صَاحِبَ السُّمُوِّ الْمَلَكِيِّ الْأَمِيرَ مُحَمَّدَ بْنَ سَلْمَانَ بْنِ عَبْدِالْعَزِيزِ آلَ سُعُودٍ لِمَا فِيهِ عِزُّ الْإِسْلَامِ وَصَلَاحُ الْبِلَادِ وَالْعِبَادِ، وَانْصُرْ جُنُودَنَا الْبَوَاسِلَ الْمُرَابِطِينَ عَلَى الْحُدُودِ، وَثَبِّتْ أَقْدَامَهُمْ، وَسَدِّدْ رَمْيَهُمْ»
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button id="ameenBtn" type="button" onclick="handleAmeenClick()"
+            class="btn-gold px-7 py-3.5 rounded-2xl font-extrabold text-base sm:text-lg flex items-center gap-2 cursor-pointer">
+            <span>آمين يا رب العالمين</span>
+            <span class="text-xl">🤲💚</span>
+          </button>
+          <div class="px-4 py-2.5 rounded-2xl bg-emeraldDeep/80 border border-royalGold/30 text-xs sm:text-sm text-goldSoft font-bold">
+            شارك في الدعاء: <span id="ameenCount" class="text-white text-base font-black mx-1">128</span> بطلًا وبطلة
+          </div>
+        </div>
+        <p id="ameenFeedback" class="text-xs sm:text-sm text-goldSoft mt-3 min-h-[22px] font-semibold transition-opacity opacity-0">
+          تقبّل الله دعاءك يا بطل وحفظ وطننا الغالي 🇸🇦
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. رحلة بطل المستقبل (الأسئلة التفاعلية + الوسام) -->
+    <section id="interactiveZone" class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+
+      <!-- شاشة البداية: إدخال اسم الطالب -->
+      <div id="startScreen" class="text-center max-w-xl mx-auto py-4 space-y-6">
+        <div class="w-20 h-20 mx-auto rounded-3xl bg-gradient-to-br from-royalGold to-amber-600 flex items-center justify-center text-4xl shadow-xl border-2 border-goldSoft">
+          🎖️
+        </div>
+        <div class="space-y-2">
+          <span class="text-xs sm:text-sm font-bold text-goldSoft uppercase tracking-wider">التحدي الوطني التفاعلي</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-white">رحلة «جندي الوطن في المستقبل»</h3>
+          <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+            أجب/أجيبي عن ٥ أسئلة وطنية ممتعة للحصول على <span class="text-goldSoft font-bold">«وسام يَامَال العِز»</span> باسمك وباسم معلمتي <span class="text-royalGold font-bold">أ. هدى جابر الطيب</span>!
+          </p>
+        </div>
+
+        <!-- اختيار اللقب واسم الطالب -->
+        <div class="bg-emeraldDeep/70 p-5 rounded-2xl border border-royalGold/40 space-y-4 text-right">
+          <div>
+            <label class="block text-xs sm:text-sm font-bold text-goldSoft mb-2">اختر/اختاري اللقب المناسب للوسام:</label>
+            <div class="grid grid-cols-2 gap-3">
+              <button type="button" id="titleGirl" onclick="selectTitle('البطلة')"
+                class="py-2.5 px-4 rounded-xl border-2 border-royalGold bg-royalGold/25 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition">
+                <span>👧</span> <span>البطلة</span>
+              </button>
+              <button type="button" id="titleBoy" onclick="selectTitle('البطل')"
+                class="py-2.5 px-4 rounded-xl border border-white/20 bg-emeraldMain/60 text-white/85 font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition">
+                <span>👦</span> <span>البطل</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label for="studentNameInput" class="block text-xs sm:text-sm font-bold text-goldSoft mb-2">
+              اكتب/اكتبي اسمك الجميل ليُكتب على الوسام:
+            </label>
+            <input id="studentNameInput" type="text" maxlength="35" placeholder="مثال: أسمهان يوسف القرني"
+              class="w-full px-4 py-3.5 rounded-xl bg-emeraldDeep border border-royalGold/50 text-white placeholder-white/40 font-bold text-base focus:outline-none focus:border-goldBright focus:ring-2 focus:ring-royalGold/40" />
+            <p id="nameErrorMsg" class="text-amber-300 text-xs font-bold mt-2 hidden">
+              ⚠️ فضلاً اكتب اسمك أولاً يا بطل لنجهّز لك الوسام!
+            </p>
+          </div>
+        </div>
+
+        <button type="button" onclick="startQuiz()"
+          class="btn-gold w-full sm:w-auto px-10 py-4 rounded-2xl font-black text-lg sm:text-xl inline-flex items-center justify-center gap-3 cursor-pointer">
+          <span>ابدأ الرحلة الوطنية</span>
+          <span>🚀</span>
+        </button>
+      </div>
+
+      <!-- شاشة الأسئلة التفاعلية -->
+      <div id="quizScreen" class="hidden space-y-6">
+        <!-- شريط التقدم واسم البطل -->
+        <div class="flex flex-wrap items-center justify-between gap-3 bg-emeraldDeep/70 px-4 py-3 rounded-2xl border border-white/10">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🏅</span>
+            <span id="activeHeroBadge" class="text-sm sm:text-base font-extrabold text-goldSoft">البطل: ...</span>
+          </div>
+          <div class="text-xs sm:text-sm font-bold text-white/90">
+            السؤال <span id="currentQNum" class="text-royalGold font-black text-base">1</span> من <span id="totalQNum">5</span>
+          </div>
+        </div>
+
+        <!-- شريط التقدم البصري -->
+        <div class="w-full h-3 bg-emeraldDeep rounded-full overflow-hidden border border-white/10 p-0.5">
+          <div id="progressBar" class="h-full bg-gradient-to-l from-goldBright to-royalGold rounded-full transition-all duration-500" style="width: 20%"></div>
+        </div>
+
+        <!-- بطاقة السؤال الحالي -->
+        <div class="bg-emeraldDeep/65 rounded-3xl p-5 sm:p-7 border border-royalGold/35 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-royalGold/20 border border-royalGold/50 text-goldSoft text-xs sm:text-sm font-bold">
+            <span id="questionCategoryIcon">🛡️</span>
+            <span id="questionCategoryText">هوية حملة يا مال العز</span>
+          </div>
+
+          <h4 id="questionText" class="text-lg sm:text-2xl font-extrabold text-white leading-relaxed">
+            نص السؤال يظهر هنا...
+          </h4>
+
+          <!-- قائمة الخيارات -->
+          <div id="optionsContainer" class="space-y-3 pt-1"></div>
+
+          <!-- التغذية الراجعة التربوية -->
+          <div id="answerFeedbackBox" class="hidden p-4 rounded-2xl bg-emeraldMain/80 border border-royalGold/50 text-sm sm:text-base text-goldSoft font-bold leading-relaxed"></div>
+
+          <!-- زر الانتقال للسؤال التالي -->
+          <div id="nextBtnWrapper" class="hidden pt-2 text-left">
+            <button type="button" onclick="nextQuestion()"
+              class="btn-gold px-7 py-3.5 rounded-2xl font-extrabold text-base inline-flex items-center gap-2 cursor-pointer">
+              <span id="nextBtnText">السؤال التالي</span>
+              <span>⬅️</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. شاشة التكريم ووسام بطل يامال العز -->
+      <div id="medalScreen" class="hidden space-y-6 text-center">
+        <div class="space-y-1">
+          <span class="inline-block px-4 py-1 rounded-full bg-royalGold/20 border border-royalGold text-goldSoft text-xs sm:text-sm font-bold">
+            🎉 مبارك إتمام التحدي الوطني بنجاح 🎉
+          </span>
+          <h3 class="text-2xl sm:text-3xl font-black text-white">تستحق وسام بطل يَامَال العِز بكل فخر!</h3>
+        </div>
+
+        <!-- بطاقة الوسام القابلة للحفظ كصورة -->
+        <div id="certificateCard" class="max-w-2xl mx-auto rounded-3xl p-6 sm:p-9 bg-gradient-to-b from-[#0d3b3c] via-[#134e4f] to-[#082627] border-2 border-royalGold shadow-2xl relative overflow-hidden">
+          <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-royalGold rounded-tr-xl opacity-80"></div>
+          <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-royalGold rounded-tl-xl opacity-80"></div>
+          <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-royalGold rounded-br-xl opacity-80"></div>
+          <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-royalGold rounded-bl-xl opacity-80"></div>
+
+          <div class="text-xs sm:text-sm text-goldSoft font-bold mb-4">
+            حملة «يا مال العز» • برنامج اعتزاز • وزارة التعليم
+          </div>
+
+          <div class="relative w-28 h-28 sm:w-32 sm:h-32 mx-auto my-4 medal-ring flex items-center justify-center">
+            <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-2xl">
+              <defs>
+                <linearGradient id="goldCoin" x1="0" y1="0" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFF6CC"/>
+                  <stop offset="30%" stop-color="#F3D066"/>
+                  <stop offset="70%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#8C670C"/>
+                </linearGradient>
+                <linearGradient id="innerEmerald" x1="25" y1="25" x2="115" y2="115" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1E7373"/>
+                  <stop offset="100%" stop-color="#0A2B2C"/>
+                </linearGradient>
+              </defs>
+              <polygon points="48,4 70,22 92,4 86,32 54,32" fill="#165B5C" stroke="#D4AF37" stroke-width="2"/>
+              <circle cx="70" cy="78" r="54" fill="url(#goldCoin)" stroke="#FFF3B8" stroke-width="3"/>
+              <circle cx="70" cy="78" r="45" fill="url(#innerEmerald)" stroke="#D4AF37" stroke-width="2.5"/>
+              <path d="M70 43L77.5 60.5L96.5 62.2L82 74.8L86.4 93.5L70 83.6L53.6 93.5L58 74.8L43.5 62.2L62.5 60.5L70 43Z" fill="url(#goldCoin)"/>
+            </svg>
+          </div>
+
+          <div class="inline-block px-6 py-1.5 rounded-full bg-gradient-to-r from-amber-500/20 via-royalGold/30 to-amber-500/20 border border-royalGold text-goldSoft font-black text-base sm:text-xl mb-3">
+            وسام بطل يَامَال العِز
+          </div>
+
+          <p class="text-sm sm:text-base text-white/90">تُهدي الطالبة <span class="text-goldSoft font-bold">أسمهان يوسف القرني</span> هذا الوسام لـ:</p>
+          <h4 id="certificateHeroName" class="text-2xl sm:text-4xl font-black gold-text-gradient my-2 py-1">
+            البطلة / أسمهان يوسف القرني
+          </h4>
+
+          <div class="mt-4 p-4 sm:p-5 rounded-2xl bg-emeraldDeep/80 border border-royalGold/40 text-sm sm:text-base leading-relaxed text-white/95 font-tajawal">
+            تقديرًا لحب الوطن الصادق، والوفاء لجنودنا البواسل، والإيمان بأن
+            <span class="text-goldSoft font-bold">«كل مواطنٍ مخلص هو جنديٌّ للوطن في مجاله»</span>؛
+            فبالعلم والاجتهاد والأخلاق نبني معًا مستقبل المملكة العربية السعودية بكل عزٍّ وشموخ 🇸🇦.
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-royalGold/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-right">
+            <div class="space-y-1">
+              <div class="text-xs text-goldSoft font-bold">إهداء الطالبة: <span class="text-white font-black">أسمهان يوسف القرني</span> (أول ابتدائي - ب)</div>
+              <div class="text-sm sm:text-base font-black text-royalGold">بإشراف المعلمة: أ. هدى جابر الطيب</div>
+              <div class="text-xs text-white/85">ابتدائية أنجال بيشة الأهلية - بنات | بيشة</div>
+            </div>
+
+            <div class="px-4 py-2.5 rounded-2xl bg-[#165b5c]/80 border border-royalGold/50 flex items-center justify-center shadow-md">
+              <img id="eatizazMoeImg" src="moe.png" alt="شعار اعتزاز ووزارة التعليم"
+                class="h-16 sm:h-20 w-auto object-contain rounded-lg"
+                onerror="this.style.display='none'; document.getElementById('eatizazMoeSvgFallback').classList.remove('hidden');" />
+              
+              <div id="eatizazMoeSvgFallback" class="hidden flex flex-col items-center text-white px-2">
+                <div class="flex items-center gap-2 mb-1.5">
+                  <div class="text-right leading-none">
+                    <div class="text-base font-black tracking-tight">اعتزاز</div>
+                    <div class="text-[8px] font-bold tracking-widest text-white/90 text-center">EATIZAZ</div>
+                  </div>
+                  <svg class="w-5 h-6" viewBox="0 0 32 40" fill="none">
+                    <path d="M9 7C9 3 23 3 23 7C23 13 11 23 6 35L11 37C15 27 25 16 25 7C25 1 7 1 7 7C7 16 17 27 21 37L26 35C21 23 9 13 9 7Z" fill="white"/>
+                  </svg>
+                </div>
+                <div class="w-24 h-[1px] bg-white/50 my-1"></div>
+                <svg class="w-24 h-8 my-0.5" viewBox="0 0 220 75" fill="none">
+                  <circle cx="110" cy="48" r="4" fill="white"/><circle cx="110" cy="59" r="4" fill="white"/><circle cx="110" cy="70" r="4" fill="white"/>
+                  <circle cx="96" cy="44" r="4" fill="white"/><circle cx="96" cy="55" r="4" fill="white"/><circle cx="96" cy="66" r="4" fill="white"/>
+                  <circle cx="124" cy="44" r="4" fill="white"/><circle cx="124" cy="55" r="4" fill="white"/><circle cx="124" cy="66" r="4" fill="white"/>
+                  <circle cx="82" cy="39" r="4.2" fill="white"/><circle cx="82" cy="50" r="4.2" fill="white"/><circle cx="82" cy="61" r="4.2" fill="white"/>
+                  <circle cx="138" cy="39" r="4.2" fill="white"/><circle cx="138" cy="50" r="4.2" fill="white"/><circle cx="138" cy="61" r="4.2" fill="white"/>
+                  <circle cx="67" cy="33" r="4.5" fill="white"/><circle cx="67" cy="45" r="4.5" fill="white"/><circle cx="67" cy="57" r="4.5" fill="white"/>
+                  <circle cx="153" cy="33" r="4.5" fill="white"/><circle cx="153" cy="45" r="4.5" fill="white"/><circle cx="153" cy="57" r="4.5" fill="white"/>
+                  <circle cx="51" cy="26" r="5" fill="white"/><circle cx="51" cy="39" r="5" fill="white"/><circle cx="51" cy="52" r="5" fill="white"/>
+                  <circle cx="169" cy="26" r="5" fill="white"/><circle cx="169" cy="39" r="5" fill="white"/><circle cx="169" cy="52" r="5" fill="white"/>
+                  <circle cx="34" cy="18" r="5.5" fill="white"/><circle cx="34" cy="32" r="5.5" fill="white"/><circle cx="34" cy="46" r="5.5" fill="white"/>
+                  <circle cx="186" cy="18" r="5.5" fill="white"/><circle cx="186" cy="32" r="5.5" fill="white"/><circle cx="186" cy="46" r="5.5" fill="white"/>
+                </svg>
+                <div class="text-[11px] font-extrabold leading-tight">وزارة التعليم</div>
+                <div class="text-[7px] text-white/85 tracking-wide">Ministry of Education</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- أزرار الحفظ والمشاركة والإعادة -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button type="button" onclick="downloadCertificateImage()"
+            class="btn-gold px-6 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base flex items-center gap-2 cursor-pointer">
+            <span>حفظ بطاقة الوسام كصورة</span>
+            <span>📥</span>
+          </button>
+          <button type="button" onclick="resetForNewHero()"
+            class="px-6 py-3.5 rounded-2xl bg-emeraldDeep hover:bg-emeraldMid border border-royalGold/50 text-goldSoft font-bold text-sm sm:text-base flex items-center gap-2 transition cursor-pointer">
+            <span>مشاركة بطل جديد</span>
+            <span>🔄</span>
+          </button>
+        </div>
+        <p id="downloadStatus" class="text-xs sm:text-sm text-goldSoft font-bold min-h-[20px]"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. الفوتر الرسمي المطابق للصورة المرفقة بألوان الحملة -->
+  <footer class="relative z-10 w-full mt-8 bg-gradient-to-b from-[#0b2f30]/95 to-[#071f20] border-t border-royalGold/35 shadow-[0_-10px_30px_rgba(0,0,0,0.35)]">
+    <div class="max-w-6xl mx-auto px-6 py-7 relative flex items-center justify-center">
+      
+      <!-- في الوسط: بيانات الطالبة والمعلمة والمدرسة -->
+      <div class="text-center space-y-1.5">
+        <p class="text-sm sm:text-base font-extrabold text-white">
+          مشاركة الطالبة: <span class="gold-text-gradient font-black">أسمهان يوسف القرني</span> <span class="text-royalGold mx-1">|</span> الصف الأول الابتدائي (ب)
+        </p>
+        <p class="text-xs sm:text-sm font-bold text-goldSoft">
+          بإشراف المعلمة: أ. هدى جابر الطيب — ابتدائية أنجال بيشة الأهلية - بنات
+        </p>
+        <p class="text-xs font-medium text-white/75">
+          حملة يا مال العز 2026© • بيشة - المملكة العربية السعودية
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================
+    // 1. المؤثرات الصوتية اللطيفة (Web Audio API)
+    // ==========================================
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function getAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, duration, type = 'sine', delay = 0, volume = 0.12) {
+      if (!soundEnabled) return;
+      try {
+        const ctx = getAudioContext();
+        if (!ctx) return;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+
+        gain.gain.setValueAtTime(0.001, ctx.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(volume, ctx.currentTime + delay + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + duration);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + delay);
+        osc.stop(ctx.currentTime + delay + duration);
+      } catch (e) {}
+    }
+
+    function playSuccessChime() {
+      playTone(523.25, 0.22, 'triangle', 0, 0.14);
+      playTone(659.25, 0.25, 'triangle', 0.1, 0.14);
+      playTone(783.99, 0.35, 'triangle', 0.2, 0.16);
+    }
+
+    function playGentleChime() {
+      playTone(440, 0.2, 'sine', 0, 0.1);
+      playTone(523.25, 0.28, 'sine', 0.12, 0.12);
+    }
+
+    function playCelebrationFanfare() {
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((n, i) => {
+        playTone(n, 0.45, 'triangle', i * 0.12, 0.16);
+      });
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+      document.getElementById('soundLabel').textContent = soundEnabled ? 'الصوت مفعّل' : 'الصوت مكتوم';
+      if (soundEnabled) playTone(600, 0.15, 'sine', 0, 0.1);
+    }
+
+    // ==========================================
+    // 2. تفاعل زر الدعاء للوطن وعداد التأمين
+    // ==========================================
+    let ameenClicked = false;
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const countEl = document.getElementById('ameenCount');
+      try {
+        const savedCount = localStorage.getItem('yamal_alezz_ameen_count');
+        const alreadyPrayed = localStorage.getItem('yamal_alezz_ameen_clicked');
+        if (savedCount && !isNaN(parseInt(savedCount, 10))) {
+          countEl.textContent = savedCount;
+        }
+        if (alreadyPrayed === 'true') {
+          ameenClicked = true;
+        }
+      } catch (e) {}
+
+      // السماح بالضغط على Enter في حقل الاسم لبدء الرحلة مباشرة
+      const nameInput = document.getElementById('studentNameInput');
+      if (nameInput) {
+        nameInput.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            startQuiz();
+          }
+        });
+      }
+    });
+
+    function handleAmeenClick() {
+      playSuccessChime();
+      const countEl = document.getElementById('ameenCount');
+      const feedbackEl = document.getElementById('ameenFeedback');
+      const btnEl = document.getElementById('ameenBtn');
+
+      if (!ameenClicked) {
+        const updated = (parseInt(countEl.textContent, 10) || 128) + 1;
+        countEl.textContent = updated;
+        ameenClicked = true;
+        try {
+          localStorage.setItem('yamal_alezz_ameen_count', String(updated));
+          localStorage.setItem('yamal_alezz_ameen_clicked', 'true');
+        } catch (e) {}
+        launchConfettiBurst(45);
+      }
+
+      btnEl.classList.add('ring-2', 'ring-goldBright');
+      feedbackEl.classList.remove('opacity-0');
+      feedbackEl.classList.add('opacity-100');
+    }
+
+    // ==========================================
+    // 3. بيانات الأسئلة التربوية والوطنية
+    // ==========================================
+    const quizQuestions = [
+      {
+        category: 'هوية حملة يا مال العز',
+        icon: '🛡️',
+        question: 'عبارة «يَامَال العِز نردّدها.. وجنودنا تجسّدها» تعبّر عن فخرنا واعتزازنا بـ:',
+        options: [
+          { text: 'جنودنا البواسل الذين يحمون حدود وطننا الغالي بكل شجاعة', isBest: true },
+          { text: 'اللعب طوال اليوم دون مذاكرة', isBest: false },
+          { text: 'السفر إلى خارج البلاد فقط', isBest: false }
+        ],
+        bestFeedback: 'إجابة رائعة! جنودنا الأبطال على الحدود يسهرون لننعم بالأمن والأمان، ونحن نفخر بهم وندعو لهم دائمًا.',
+        gentleFeedback: 'أحسنت المحاولة! المقصود بها جنودنا البواسل الذين يحمون حدود وطننا الغالي ويضحّون من أجل أمننا.'
+      },
+      {
+        category: 'الوفاء والتقدير',
+        icon: '💚',
+        question: 'كيف نعبّر عن شكرنا ووفائنا لجنودنا البواسل ونحن طلاب في المدرسة؟',
+        options: [
+          { text: 'بالدعاء الصادق لهم، والاجتهاد في دروسنا لنرفع اسم وطننا', isBest: true },
+          { text: 'بإهمال الواجبات المدرسية', isBest: false },
+          { text: 'بالصمت وعدم التحدث عن الوطن', isBest: false }
+        ],
+        bestFeedback: 'بوركت يا بطل! دعاؤنا لجنودنا واجتهادنا في طلب العلم هما أجمل هدية نقدمها لوطننا الغالي.',
+        gentleFeedback: 'جميل أن نشارك! أجمل وفاء نقدمّه لجنودنا هو الدعاء الصادق لهم والاجتهاد في دراستنا.'
+      },
+      {
+        category: 'جندي المستقبل',
+        icon: '🚀',
+        question: 'كيف تكون جنديًا مخلصًا لوطنك في المستقبل عندما تكبر؟',
+        options: [
+          { text: 'في أي تخصص أختاره؛ طبيبًا، معلمًا، مهندسًا، أو جنديًا.. فكلنا نخدم الوطن بإخلاصنا!', isBest: true },
+          { text: 'فقط إذا لم أتعلم أي مهنة مفيدة', isBest: false },
+          { text: 'إذا فكرت في نفسي فقط دون مساعدة وطني', isBest: false }
+        ],
+        bestFeedback: 'يا لها من إجابة عظيمة! الطبيب يعالج، والمعلم يبني العقول، والمهندس يعمّر، والجندي يحمي الحدود.. كلنا جنود للوطن بإتقاننا وإخلاصنا!',
+        gentleFeedback: 'تذكّر دائمًا يا بطل: أي تخصص نبدع فيه في المستقبل (طب، تعليم، هندسة، عسكرية) يجعلنا جنودًا أوفياء نبني ونحمي وطننا!'
+      },
+      {
+        category: 'السلوك الوطني اليومي',
+        icon: '🇸🇦',
+        question: 'أيّ من هذه التصرفات اليومية يدل على حبك واعتزازك بوطنك؟',
+        options: [
+          { text: 'المحافظة على نظافة مدرستي وممتلكات وطني واحترام العلم السعودي', isBest: true },
+          { text: 'رمي الأوراق في ساحة المدرسة', isBest: false },
+          { text: 'الكتابة على الجدران والطاولات', isBest: false }
+        ],
+        bestFeedback: 'رائع ومميز! المواطن الصالح يحافظ على نظافة مدرسته ووطنه ويحترم علم بلاده الذي يحمل كلمة التوحيد.',
+        gentleFeedback: 'انتبه يا بطل! حُب الوطن يظهر في أفعالنا الجميلة مثل المحافظة على نظافة مدرستنا واحترام علمنا.'
+      },
+      {
+        category: 'رسالة قلبية للحدود',
+        icon: '💌',
+        question: 'ما هي أجمل رسالة نرسلها اليوم لأبطالنا المرابطين على الجبهات؟',
+        options: [
+          { text: 'شكرًا يا حماة الوطن، قلوبنا معكم ودعواتنا تحفظكم أينما كنتم', isBest: true },
+          { text: 'نحن ننسى جهودكم ولا نتذكركم', isBest: false },
+          { text: 'لا يهمنا أمن الوطن', isBest: false }
+        ],
+        bestFeedback: 'كلمات تلامس القلب! أتممت جميع الأسئلة بنجاح واستحققت وسام بطل يَامَال العِز بكل جدارة!',
+        gentleFeedback: 'أجمل رسالة لأبطالنا هي: شكرًا يا حماة الوطن، قلوبنا معكم ودعواتنا تحفظكم دائمًا!'
+      }
+    ];
+
+    // ==========================================
+    // 4. منطق التفاعل والأسئلة التربوية
+    // ==========================================
+    let heroTitle = 'البطلة';
+    let heroName = '';
+    let currentQuestionIndex = 0;
+
+    function selectTitle(title) {
+      heroTitle = title;
+      playTone(540, 0.12, 'sine', 0, 0.08);
+      const boyBtn = document.getElementById('titleBoy');
+      const girlBtn = document.getElementById('titleGirl');
+
+      if (title === 'البطل') {
+        boyBtn.className = 'py-2.5 px-4 rounded-xl border-2 border-royalGold bg-royalGold/25 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition';
+        girlBtn.className = 'py-2.5 px-4 rounded-xl border border-white/20 bg-emeraldMain/60 text-white/85 font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition';
+      } else {
+        girlBtn.className = 'py-2.5 px-4 rounded-xl border-2 border-royalGold bg-royalGold/25 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition';
+        boyBtn.className = 'py-2.5 px-4 rounded-xl border border-white/20 bg-emeraldMain/60 text-white/85 font-bold text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer transition';
+      }
+    }
+
+    function startQuiz() {
+      const inputEl = document.getElementById('studentNameInput');
+      const errorEl = document.getElementById('nameErrorMsg');
+      const rawName = inputEl.value.trim();
+
+      if (!rawName) {
+        errorEl.classList.remove('hidden');
+        inputEl.focus();
+        playGentleChime();
+        return;
+      }
+
+      errorEl.classList.add('hidden');
+      heroName = rawName;
+      currentQuestionIndex = 0;
+
+      playSuccessChime();
+      document.getElementById('activeHeroBadge').textContent = `${heroTitle}: ${heroName}`;
+      document.getElementById('totalQNum').textContent = quizQuestions.length;
+
+      document.getElementById('startScreen').classList.add('hidden');
+      document.getElementById('medalScreen').classList.add('hidden');
+      document.getElementById('quizScreen').classList.remove('hidden');
+
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const q = quizQuestions[currentQuestionIndex];
+      document.getElementById('currentQNum').textContent = currentQuestionIndex + 1;
+      const progressPercent = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
+      document.getElementById('progressBar').style.width = `${progressPercent}%`;
+
+      document.getElementById('questionCategoryIcon').textContent = q.icon;
+      document.getElementById('questionCategoryText').textContent = q.category;
+      document.getElementById('questionText').textContent = q.question;
+
+      const optionsContainer = document.getElementById('optionsContainer');
+      optionsContainer.innerHTML = '';
+
+      const feedbackBox = document.getElementById('answerFeedbackBox');
+      feedbackBox.classList.add('hidden');
+      feedbackBox.textContent = '';
+
+      const nextBtnWrapper = document.getElementById('nextBtnWrapper');
+      nextBtnWrapper.classList.add('hidden');
+
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-card w-full text-right p-4 sm:p-5 rounded-2xl text-white font-bold text-sm sm:text-base flex items-center gap-3 cursor-pointer';
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl bg-royalGold/20 border border-royalGold/50 text-goldSoft font-black flex items-center justify-center shrink-0">
+            ${idx + 1}
+          </span>
+          <span class="flex-1 leading-relaxed">${opt.text}</span>
+        `;
+        btn.onclick = () => selectOption(btn, opt.isBest, q);
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function selectOption(selectedBtn, isBest, questionObj) {
+      const allBtns = document.querySelectorAll('#optionsContainer button');
+      allBtns.forEach((b, i) => {
+        b.disabled = true;
+        b.classList.remove('cursor-pointer');
+        if (questionObj.options[i].isBest) {
+          b.classList.add('option-correct');
+        }
+      });
+
+      const feedbackBox = document.getElementById('answerFeedbackBox');
+      feedbackBox.classList.remove('hidden');
+
+      if (isBest) {
+        playSuccessChime();
+        feedbackBox.textContent = `🌟 ${questionObj.bestFeedback}`;
+      } else {
+        selectedBtn.classList.add('option-gentle');
+        playGentleChime();
+        feedbackBox.textContent = `💡 ${questionObj.gentleFeedback}`;
+      }
+
+      const nextBtnText = document.getElementById('nextBtnText');
+      if (currentQuestionIndex === quizQuestions.length - 1) {
+        nextBtnText.textContent = 'استلام وسام بطل يَامَال العِز 🎖️';
+      } else {
+        nextBtnText.textContent = 'السؤال التالي';
+      }
+      document.getElementById('nextBtnWrapper').classList.remove('hidden');
+    }
+
+    function nextQuestion() {
+      if (currentQuestionIndex < quizQuestions.length - 1) {
+        currentQuestionIndex++;
+        playTone(580, 0.15, 'sine', 0, 0.08);
+        renderQuestion();
+      } else {
+        showMedalScreen();
+      }
+    }
+
+    function showMedalScreen() {
+      document.getElementById('quizScreen').classList.add('hidden');
+      document.getElementById('medalScreen').classList.remove('hidden');
+      document.getElementById('certificateHeroName').textContent = `${heroTitle} / ${heroName}`;
+      document.getElementById('downloadStatus').textContent = '';
+
+      playCelebrationFanfare();
+      launchConfettiBurst(130);
+    }
+
+    function resetForNewHero() {
+      playTone(500, 0.15, 'sine', 0, 0.08);
+      document.getElementById('studentNameInput').value = '';
+      document.getElementById('medalScreen').classList.add('hidden');
+      document.getElementById('quizScreen').classList.add('hidden');
+      document.getElementById('startScreen').classList.remove('hidden');
+      document.getElementById('studentNameInput').focus();
+    }
+
+    // ==========================================
+    // 5. تصدير بطاقة الوسام كصورة عالية الجودة
+    // ==========================================
+    function downloadCertificateImage() {
+      const statusEl = document.getElementById('downloadStatus');
+      statusEl.textContent = 'جاري تجهيز صورة الوسام...';
+
+      try {
+        const width = 1080;
+        const height = 1350;
+        const canvas = document.createElement('canvas');
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+
+        // خلفية متدرجة فاخرة
+        const bgGrad = ctx.createLinearGradient(0, 0, width, height);
+        bgGrad.addColorStop(0, '#0d3b3c');
+        bgGrad.addColorStop(0.5, '#134e4f');
+        bgGrad.addColorStop(1, '#082627');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, width, height);
+
+        // إطار ذهبي مزدوج
+        ctx.strokeStyle = '#d4af37';
+        ctx.lineWidth = 8;
+        ctx.strokeRect(36, 36, width - 72, height - 72);
+
+        ctx.strokeStyle = 'rgba(243, 229, 171, 0.45)';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(54, 54, width - 108, height - 108);
+
+        ctx.textAlign = 'center';
+
+        // الترويسة العليا
+        ctx.fillStyle = '#f3e5ab';
+        ctx.font = 'bold 28px Cairo, sans-serif';
+        ctx.fillText('حملة «يا مال العز»  •  برنامج اعتزاز  •  وزارة التعليم', width / 2, 130);
+
+        // رسم الميدالية الذهبية
+        const cx = width / 2;
+        const cy = 370;
+
+        // شريطة الميدالية
+        ctx.fillStyle = '#165B5C';
+        ctx.strokeStyle = '#d4af37';
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.moveTo(cx - 75, 175);
+        ctx.lineTo(cx, 235);
+        ctx.lineTo(cx + 75, 175);
+        ctx.lineTo(cx + 55, 275);
+        ctx.lineTo(cx - 55, 275);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // دائرة الذهب الخارجية
+        const coinGrad = ctx.createLinearGradient(cx - 140, cy - 140, cx + 140, cy + 140);
+        coinGrad.addColorStop(0, '#FFF6CC');
+        coinGrad.addColorStop(0.4, '#F3D066');
+        coinGrad.addColorStop(0.8, '#D4AF37');
+        coinGrad.addColorStop(1, '#8C670C');
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 145, 0, Math.PI * 2);
+        ctx.fillStyle = coinGrad;
+        ctx.fill();
+        ctx.lineWidth = 6;
+        ctx.strokeStyle = '#FFF3B8';
+        ctx.stroke();
+
+        // دائرة الزمرد الداخلية
+        ctx.beginPath();
+        ctx.arc(cx, cy, 118, 0, Math.PI * 2);
+        ctx.fillStyle = '#0e3c3d';
+        ctx.fill();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = '#d4af37';
+        ctx.stroke();
+
+        // نجمة خماسية ذهبية في المنتصف
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.beginPath();
+        for (let i = 0; i < 5; i++) {
+          ctx.lineTo(Math.cos((18 + i * 72) * Math.PI / 180) * 68, -Math.sin((18 + i * 72) * Math.PI / 180) * 68);
+          ctx.lineTo(Math.cos((54 + i * 72) * Math.PI / 180) * 29, -Math.sin((54 + i * 72) * Math.PI / 180) * 29);
+        }
+        ctx.closePath();
+        ctx.fillStyle = coinGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // عنوان الوسام
+        ctx.fillStyle = '#d4af37';
+        ctx.font = '900 46px Cairo, sans-serif';
+        ctx.fillText('وسام بطل يَامَال العِز', width / 2, 625);
+
+        // اسم الطالب
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '600 30px Cairo, sans-serif';
+        ctx.fillText('تُهدي الطالبة أسمهان يوسف القرني هذا الوسام بكل فخر لـ:', width / 2, 695);
+
+        ctx.fillStyle = '#f3e5ab';
+        ctx.font = '900 58px Cairo, sans-serif';
+        ctx.fillText(`${heroTitle} / ${heroName}`, width / 2, 780);
+
+        // النص التربوي
+        ctx.fillStyle = 'rgba(255,255,255,0.95)';
+        ctx.font = '600 30px Cairo, sans-serif';
+        ctx.fillText('تقديرًا لحب الوطن الصادق، والوفاء لجنودنا البواسل،', width / 2, 875);
+        ctx.fillText('والإيمان بأن كل مواطنٍ مخلص هو جنديٌّ للوطن في مجاله', width / 2, 925);
+        ctx.fillText('بالعلم والاجتهاد والأخلاق نبني مستقبل المملكة العربية السعودية 🇸🇦', width / 2, 975);
+
+        // خط فاصل قبل التوقيع
+        ctx.strokeStyle = 'rgba(212, 175, 55, 0.5)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(140, 1045);
+        ctx.lineTo(width - 140, 1045);
+        ctx.stroke();
+
+        // توقيع الطالبة والمعلمة والمدرسة
+        ctx.fillStyle = '#d4af37';
+        ctx.font = '900 30px Cairo, sans-serif';
+        ctx.fillText('بإشراف المعلمة: أ. هدى جابر الطيب', width / 2, 1098);
+
+        ctx.fillStyle = '#f3e5ab';
+        ctx.font = 'bold 26px Cairo, sans-serif';
+        ctx.fillText('مشاركة الطالبة: أسمهان يوسف القرني — الصف الأول الابتدائي (ب)', width / 2, 1142);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '600 24px Cairo, sans-serif';
+        ctx.fillText('ابتدائية أنجال بيشة الأهلية - بنات | بيشة — تعليم عسير', width / 2, 1184);
+
+        const badgeImg = document.getElementById('moeHeaderImg');
+        if (badgeImg && badgeImg.complete && badgeImg.naturalWidth > 0) {
+          const targetH = 85;
+          const ratio = badgeImg.naturalWidth / badgeImg.naturalHeight;
+          const targetW = targetH * ratio;
+          ctx.drawImage(badgeImg, (width - targetW) / 2, 1195, targetW, targetH);
+        } else {
+          ctx.fillStyle = '#f3e5ab';
+          ctx.font = 'bold 24px Cairo, sans-serif';
+          ctx.fillText('برنامج اعتزاز  |  وزارة التعليم', width / 2, 1240);
+        }
+
+        const link = document.createElement('a');
+        link.download = `وسام-يا-مال-العز-${heroName.replace(/\s+/g, '-')}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+
+        playSuccessChime();
+        statusEl.textContent = '✅ تم حفظ بطاقة الوسام في جهازك بنجاح!';
+      } catch (err) {
+        statusEl.textContent = '⚠️ تعذر حفظ الصورة تلقائيًا، يمكنك أخذ لقطة شاشة للوسام.';
+      }
+    }
+
+    // ==========================================
+    // 6. جسيمات الخلفية والكونفيتي الاحتفالي
+    // ==========================================
+    const pCanvas = document.getElementById('particlesCanvas');
+    const pCtx = pCanvas.getContext('2d');
+    const cCanvas = document.getElementById('confettiCanvas');
+    const cCtx = cCanvas.getContext('2d');
+
+    let particles = [];
+    let confettiPieces = [];
+
+    function resizeCanvases() {
+      pCanvas.width = window.innerWidth;
+      pCanvas.height = window.innerHeight;
+      cCanvas.width = window.innerWidth;
+      cCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvases);
+    resizeCanvases();
+
+    for (let i = 0; i < 32; i++) {
+      particles.push({
+        x: Math.random() * pCanvas.width,
+        y: Math.random() * pCanvas.height,
+        r: Math.random() * 2.2 + 0.8,
+        dx: (Math.random() - 0.5) * 0.35,
+        dy: -Math.random() * 0.4 - 0.15,
+        alpha: Math.random() * 0.45 + 0.15
+      });
+    }
+
+    function launchConfettiBurst(count = 80) {
+      const colors = ['#d4af37', '#ffd700', '#f3e5ab', '#25D366', '#ffffff'];
+      for (let i = 0; i < count; i++) {
+        confettiPieces.push({
+          x: cCanvas.width / 2 + (Math.random() - 0.5) * 260,
+          y: cCanvas.height * 0.45,
+          w: Math.random() * 10 + 5,
+          h: Math.random() * 6 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          vx: (Math.random() - 0.5) * 12,
+          vy: (Math.random() - 0.85) * 13,
+          rot: Math.random() * 360,
+          vRot: (Math.random() - 0.5) * 12,
+          life: 140
+        });
+      }
+    }
+
+    function animateEffects() {
+      pCtx.clearRect(0, 0, pCanvas.width, pCanvas.height);
+      particles.forEach((p) => {
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.y < -10) p.y = pCanvas.height + 10;
+        if (p.x < -10) p.x = pCanvas.width + 10;
+        if (p.x > pCanvas.width + 10) p.x = -10;
+
+        pCtx.beginPath();
+        pCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        pCtx.fillStyle = `rgba(212, 175, 55, ${p.alpha})`;
+        pCtx.fill();
+      });
+
+      cCtx.clearRect(0, 0, cCanvas.width, cCanvas.height);
+      confettiPieces = confettiPieces.filter((c) => c.life > 0);
+      confettiPieces.forEach((c) => {
+        c.x += c.vx;
+        c.y += c.vy;
+        c.vy += 0.28;
+        c.rot += c.vRot;
+        c.life--;
+
+        cCtx.save();
+        cCtx.translate(c.x, c.y);
+        cCtx.rotate((c.rot * Math.PI) / 180);
+        cCtx.fillStyle = c.color;
+        cCtx.globalAlpha = Math.min(1, c.life / 35);
+        cCtx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+        cCtx.restore();
+      });
+
+      requestAnimationFrame(animateEffects);
+    }
+    animateEffects();
+  </script>
+</body>
+</html>
